@@ -6,3 +6,5 @@
 - latex (only if you want to utilize its functionality)
 - numpy
 - manim
+## Contributing
+If you actually see any value in this vibecodium slop fork it and make it your own, I currently do not have the willpower to deal with PRs
